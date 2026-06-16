@@ -1,0 +1,16 @@
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
+*.VC.db
+*.opendb
+*.ilk
+*.pdb
+*.obj
+*.exe
+*.log
+results.txt
+edges_*.ppm
+result_*.ppm
